@@ -30,7 +30,9 @@ export async function getSessionUser(
     }
 
     const requestHeaders = await headers();
-    if (!getSessionCookie(requestHeaders, { cookiePrefix: process.env.APP_ENV })) {
+    if (
+        !getSessionCookie(requestHeaders, { cookiePrefix: process.env.APP_ENV })
+    ) {
         return null;
     }
 

@@ -9,7 +9,6 @@
         "./server/vercel-bypass": "./src/server/vercel-bypass.ts",
         "./server/app-jwt": "./src/server/app-jwt.ts",
         "./server/request-signature": "./src/server/request-signature.ts",
-        "./email": "./src/email/index.ts",
         "./client": "./src/client/index.ts",
         "./validation": "./src/validation/index.ts",
         "./constants": "./src/constants/index.ts",
@@ -20,10 +19,8 @@
         "@better-auth/passkey": "1.7.12",
         "@better-auth/sso": "1.7.12",
         "@enesusta/url-query-builder": "^1.0.0",
-        "@react-email/components": "^1.0.12",
         "better-auth": "^1.7.12",
         "jose": "^6.2.3",
-        "resend": "^4.0.0",
         "zod": "^4.5.4"
     },
     "peerDependencies": {
